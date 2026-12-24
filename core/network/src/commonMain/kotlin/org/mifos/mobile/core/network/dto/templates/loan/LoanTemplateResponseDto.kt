@@ -19,7 +19,7 @@ import org.mifos.mobile.core.network.dto.products.loan.LoanProductResponseDto
 @Serializable
 data class LoanTemplateResponseDto(
 
-    val clientId: Int? = null,
+    val clientId: Long? = null,
 
     val clientAccountNo: String? = null,
 

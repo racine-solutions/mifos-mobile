@@ -17,7 +17,7 @@ import org.mifos.mobile.core.model.Parcelize
 @Parcelize
 data class LoansPayload(
 
-    val clientId: Int? = null,
+    val clientId: Long? = null,
 
     val productId: Int? = null,
 

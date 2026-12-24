@@ -23,7 +23,7 @@ import template.core.base.database.PrimaryKey
 data class ChargeEntity(
     @PrimaryKey(autoGenerate = false)
     val id: Int? = null,
-    val clientId: Int? = null,
+    val clientId: Long? = null,
     val chargeId: Int? = null,
     val name: String? = null,
     val dueDate: ArrayList<Int?> = arrayListOf(),

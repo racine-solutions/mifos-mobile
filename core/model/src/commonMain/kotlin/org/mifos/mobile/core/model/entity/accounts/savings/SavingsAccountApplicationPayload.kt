@@ -18,7 +18,7 @@ import org.mifos.mobile.core.model.Parcelize
 data class SavingsAccountApplicationPayload(
 
     // Mandatory
-    val clientId: Int? = null,
+    val clientId: Long? = null,
     val productId: Int? = null,
     val submittedOnDate: String? = null,
     val locale: String,

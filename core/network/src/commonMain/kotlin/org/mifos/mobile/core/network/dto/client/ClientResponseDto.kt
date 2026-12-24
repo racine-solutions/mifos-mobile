@@ -14,7 +14,7 @@ import org.mifos.mobile.core.network.dto.common.FlexibleDateListSerializer
 
 @Serializable
 data class ClientResponseDto(
-    val id: Int = 0,
+    val id: Long = 0L,
 
     val accountNo: String? = null,
 

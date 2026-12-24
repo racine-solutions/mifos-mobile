@@ -17,7 +17,7 @@ data class AccountLinkingOptionsResponseDto(
 
     val accountNo: String? = null,
 
-    val clientId: Int? = null,
+    val clientId: Long? = null,
 
     val clientName: String? = null,
 

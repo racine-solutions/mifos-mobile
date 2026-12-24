@@ -26,7 +26,7 @@ data class LoanWithAssociationsResponseDto(
 
     val status: LoanStatusResponseDto? = null,
 
-    val clientId: Int? = null,
+    val clientId: Long? = null,
 
     val clientAccountNo: String? = null,
 

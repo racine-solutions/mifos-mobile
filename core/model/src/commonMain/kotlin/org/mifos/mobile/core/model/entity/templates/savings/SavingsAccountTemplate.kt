@@ -17,7 +17,7 @@ import org.mifos.mobile.core.model.entity.accounts.savings.Currency
 @Serializable
 @Parcelize
 data class SavingsAccountTemplate(
-    val clientId: Int = 0,
+    val clientId: Long = 0L,
     val clientName: String? = null,
     val savingsProductId: Int? = null,
     val savingsProductName: String? = null,

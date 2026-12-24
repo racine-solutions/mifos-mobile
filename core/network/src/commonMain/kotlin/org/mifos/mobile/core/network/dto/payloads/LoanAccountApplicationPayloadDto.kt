@@ -14,7 +14,7 @@ import kotlinx.serialization.Serializable
 @Serializable
 data class LoanAccountApplicationPayloadDto(
 
-    val clientId: Int? = null,
+    val clientId: Long? = null,
 
     val productId: Int? = null,
 

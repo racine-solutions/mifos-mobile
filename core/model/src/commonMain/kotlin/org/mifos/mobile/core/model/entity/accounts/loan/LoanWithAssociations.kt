@@ -26,7 +26,7 @@ data class LoanWithAssociations(
 
     val status: Status? = null,
 
-    val clientId: Int? = null,
+    val clientId: Long? = null,
 
     val clientAccountNo: String? = null,
 

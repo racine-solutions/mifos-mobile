@@ -15,7 +15,7 @@ import kotlinx.serialization.Serializable
 data class SavingsAccountApplicationPayloadDto(
 
     // Mandatory
-    val clientId: Int? = null,
+    val clientId: Long? = null,
     val productId: Int? = null,
     val submittedOnDate: String? = null,
     val locale: String,
