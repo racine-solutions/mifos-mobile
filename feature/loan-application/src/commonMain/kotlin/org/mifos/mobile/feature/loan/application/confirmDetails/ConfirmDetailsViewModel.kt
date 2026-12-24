@@ -342,7 +342,7 @@ internal class ConfirmDetailsViewModel(
         amortizationType = state.loanTemplate?.amortizationType?.id,
         expectedDisbursementDate = state.disbursementDate,
         transactionProcessingStrategyCode = state.loanTemplate?.transactionProcessingStrategyCode,
-        clientId = state.clientId.toInt(),
+        clientId = state.clientId,
         loanType = "individual",
         submittedOnDate = state.disbursementDate,
     )

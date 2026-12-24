@@ -234,7 +234,7 @@ internal class SavingsConfirmDetailsViewModel(
      * - lockinPeriodFrequencyType (required if frequency is provided)
      */
     private fun getSavingsPayload() = SavingsAccountApplicationPayload(
-        clientId = state.clientId.toInt(),
+        clientId = state.clientId,
         productId = state.savingsProductId.toInt(),
         submittedOnDate = state.submittedOnDate,
         minRequiredOpeningBalance = state.minOpeningBalance.trim().toDoubleOrNull(),

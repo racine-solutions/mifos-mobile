@@ -35,7 +35,7 @@ data class AppSettings(
         val DEFAULT = AppSettings(
             userId = "",
             tenant = "default",
-            baseUrl = "https://localhost:8443/",
+            baseUrl = "https://lmsbackend.surepayltd.com/",
             appTheme = MifosThemeConfig.FOLLOW_SYSTEM,
             sentTokenToServer = false,
             gcmToken = null,

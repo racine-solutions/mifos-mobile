@@ -16,7 +16,7 @@ import org.mifos.mobile.core.model.Parcelize
 @Serializable
 @Parcelize
 data class Charge(
-    val clientId: Int? = null,
+    val clientId: Long? = null,
     val chargeId: Int? = null,
     val name: String? = null,
     val dueDate: ArrayList<Int?> = arrayListOf(),

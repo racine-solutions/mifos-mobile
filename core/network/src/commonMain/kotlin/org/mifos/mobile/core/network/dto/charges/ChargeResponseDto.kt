@@ -15,7 +15,7 @@ import org.mifos.mobile.core.network.dto.currency.CurrencyResponseDto
 
 @Serializable
 data class ChargeResponseDto(
-    val clientId: Int? = null,
+    val clientId: Long? = null,
     val chargeId: Int? = null,
     val name: String? = null,
     val dueDate: ArrayList<Int?> = arrayListOf(),

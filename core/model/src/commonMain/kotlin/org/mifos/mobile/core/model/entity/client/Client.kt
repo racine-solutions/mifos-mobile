@@ -17,7 +17,7 @@ import org.mifos.mobile.core.model.entity.Timeline
 @Serializable
 @Parcelize
 data class Client(
-    val id: Int = 0,
+    val id: Long = 0L,
 
     val accountNo: String? = null,
 

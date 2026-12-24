@@ -26,7 +26,7 @@ import org.mifos.mobile.core.model.entity.accounts.loan.TermPeriodFrequencyType
 @Parcelize
 data class LoanTemplate(
 
-    val clientId: Int? = null,
+    val clientId: Long? = null,
 
     val clientAccountNo: String? = null,
 

@@ -16,7 +16,7 @@ import org.mifos.mobile.core.network.dto.products.savings.SavingsProductResponse
 
 @Serializable
 data class SavingsAccountTemplateResponseDto(
-    val clientId: Int = 0,
+    val clientId: Long = 0L,
     val clientName: String? = null,
     val savingsProductId: Int? = null,
     val savingsProductName: String? = null,
